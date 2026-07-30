@@ -2,7 +2,7 @@
 
 ## About Me
 
-I'm a Software Engineer and AI Practitioner with 5 years of experience building data platforms, analytics solutions, cloud infrastructure, and AI-powered applications. My work spans data engineering, business intelligence, machine learning, and multi-agent AI systems across enterprise and startup environments. I enjoy solving complex problems with data, automating workflows, and building products that create measurable business impact.
+I'm a Software Engineer and AI Practitioner with 4 years of experience building data platforms, analytics solutions, cloud infrastructure, and AI-powered applications. My work spans data engineering, business intelligence, machine learning, and multi-agent AI systems across enterprise and startup environments. I enjoy solving complex problems with data, automating workflows, and building products that create measurable business impact.
 
 ---
 
